@@ -58,8 +58,10 @@ Once installed, Shine provides the `shine` command (as of v1.5).
 Available commands
 ==================
 
-install
--------
+File system creation
+--------------------
+
+### install
 
 Install a filesystem from a model file. The model file may describes the entire Lustre filesystem or only target patterns that will match Shine's backend entries.
 
@@ -69,14 +71,20 @@ Typical usage is:
 
 By installing, we mean that shine will generate a filesystem configuration and will spread it to the concerned nodes (MGS, MDS, OSS and clients).
 
-update
-------
+### update
 
 Update an installed file system. This command applies the changes you made to an installed filesystem model and copy the filesystem and tuning configuration files. This is useful to change default striping, ost options, add/remove clients and more, or simply update the configuration files.
 
 Typical usage is:
 
     # shine update -m /etc/shine/models/testfs.lmf
+
+remove
+------
+
+Delete shine filesystem configuration. Also remove configuration in backend if defined. Lustre devices are not touched and so data is preserved. This only remove the Shine part.
+
+    # shine remove -f testfs
 
 config
 ------
