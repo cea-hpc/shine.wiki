@@ -79,22 +79,22 @@ Typical usage is:
 
     # shine update -m /etc/shine/models/testfs.lmf
 
-remove
-------
+### remove
 
 Delete shine filesystem configuration. Also remove configuration in backend if defined. Lustre devices are not touched and so data is preserved. This only remove the Shine part.
 
     # shine remove -f testfs
 
-config
-------
+### config
 
 Query and display fileystem configuration in an efficient way. Shine can query and display a filesystem configuration using locally stored configuration. This does not execute any remote command. Display could be highly tuned through command line option to achieve specific output.
 
     # shine config -f testfs
 
-format
-------
+File system actions
+-------------------
+
+### format
 
 Format an installed filesystem.
 
@@ -102,8 +102,7 @@ Typical usage is:
 
     # shine format -f testfs
 
-start
------
+### start
 
 Start filesystem servers.
 
@@ -111,8 +110,7 @@ Typical usage is:
 
     # shine start -f testfs
 
-stop
-----
+### stop
 
 Stop filesystem servers.
 
@@ -120,8 +118,7 @@ Typical usage is:
 
     # shine stop -f testfs
 
-fsck
-----
+### fsck
 
 Perform a "check and repair" fsck on specified targets backend file system in parallel.
 
@@ -129,8 +126,7 @@ Typical usage is:
 
     # shine fsck -f testfs
 
-tunefs
-------
+### tunefs
 
 Run `tunefs.lustre` in parallel on filesystem targets. This could be used to regenerate MGS configuration and repair it.
 
@@ -138,8 +134,7 @@ Typical usage is:
 
     # shine tunefs -f testfs
 
-mount
------
+### mount
 
 Mount filesystem clients.
 
@@ -147,8 +142,7 @@ Typical usage is:
 
     # shine mount -f testfs
 
-umount
-------
+### umount
 
 Un-mount filesystem clients.
 
@@ -156,8 +150,7 @@ Typical usage is:
 
     # shine umount -f testfs
 
-status
-------
+### status
 
 Get filesystem current status.
 
