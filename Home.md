@@ -1,6 +1,3 @@
-Presentation
-============
-
 **Shine** is a command line tool designed to setup and manage the [Lustre](http://lustre.org/) file system on a cluster. 
 It aims at centralize and simplify Lustre filesystem management task with:
 
@@ -15,7 +12,7 @@ Documentation
     * Add new OSTs
 * [[Shine command list]]
 * Publications:
-    * [Shine presentation at LAD'12](http://www.eofs.org/fileadmin/lad2012/14_Aurelien_Degremont_CEA_Shine_Lustre_Admin_Tool.pdf)
+    * [Shine presentation at LAD'12](https://www.eofs.eu/_media/events/lad12/14_aurelien_degremont_cea_shine_lustre_admin_tool.pdf)
 
 Mailing lists
 =============
