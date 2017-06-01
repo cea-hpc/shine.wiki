@@ -1,7 +1,7 @@
 Introduction
 ============
 
-Once installed, Shine provides the `shine` command.
+Once installed, Shine provides the `shine` command (as of v1.5).
 
     Usage: shine [options] COMMAND [options]
     
