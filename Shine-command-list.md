@@ -78,6 +78,13 @@ Typical usage is:
 
     # shine update -m /etc/shine/models/testfs.lmf
 
+config
+------
+
+Query and display fileystem configuration in an efficient way. Shine can query and display a filesystem configuration using locally stored configuration. This does not execute any remote command. Display could be highly tuned through command line option to achieve specific output.
+
+    # shine config -f testfs
+
 format
 ------
 
