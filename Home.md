@@ -13,7 +13,3 @@ Documentation
 * [[Shine command list]]
 * Publications:
     * [Shine presentation at LAD'12](https://www.eofs.eu/_media/events/lad12/14_aurelien_degremont_cea_shine_lustre_admin_tool.pdf)
-
-Mailing lists
-=============
- * [shine-devel](https://sourceforge.net/mailarchive/forum.php?forum_name=lustre-shine-devel): General discussions for developpers and users needing help.
